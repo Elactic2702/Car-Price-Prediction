@@ -15,8 +15,14 @@ st.write("Enter the car details to predict its selling price.")
 
 # Input fields
 name = st.selectbox(
-    "Select Car Brand",
-    sorted(cars_data["name"].unique())
+    'Select Car Brand',
+    [
+        'Maruti', 'Skoda', 'Honda', 'Hyundai', 'Toyota', 'Ford',
+        'Renault', 'Mahindra', 'Tata', 'Chevrolet', 'Datsun', 'Jeep',
+        'Mercedes-Benz', 'Mitsubishi', 'Audi', 'Volkswagen', 'BMW',
+        'Nissan', 'Lexus', 'Jaguar', 'Land', 'MG', 'Volvo', 'Daewoo',
+        'Kia', 'Fiat', 'Force', 'Ambassador', 'Ashok', 'Isuzu', 'Opel'
+    ]
 )
 
 year = st.slider(
